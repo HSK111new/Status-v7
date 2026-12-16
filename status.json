@@ -2,7 +2,7 @@
   "messages": [
     {
       "type": "info",
-      "where": ["all"],
+      "where": ["info","index"],
       "title": "WICHTIG",
       "message": "wir versenden wieder ab Februar soefern wir alle produkte auf Lager haben!",
       "color": "224, 73, 73",
