@@ -1,4 +1,12 @@
 {
-  "status": true,
-  "status_text": "Heute ist Admin Abuse um: 18 Uhr"
+  "messages": [
+    {
+      "type": "info",
+      "where": ["info"],
+      "title": "WICHTIG",
+      "message": "wir versenden wieder ab Februar soefern wir alle produkte auf Lager haben!",
+      "color": "224, 73, 73",
+      "symbol": "!"
+    }
+  ]
 }
