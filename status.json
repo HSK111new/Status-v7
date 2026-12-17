@@ -7,6 +7,14 @@
       "message": "wir versenden wieder ab Februar soefern wir alle produkte auf Lager haben!",
       "color": "224, 73, 73",
       "symbol": "!"
+    },
+    {
+      "type": "info",
+      "where": ["info"],
+      "title": "Lieferung",
+      "message": "Momentan versenden wir keine Feuerwerkskörper wegen verstärkten Polizeikontrollen!",
+      "color": "255, 251, 0",
+      "symbol": "!"
     }
   ]
 }
